@@ -17,7 +17,7 @@ verified **bit-exact against the BWA-MEM2 C++ reference** and mutation-tested.
 > What it verifies, and against which reference model, is set out in
 > [`docs/rtl_verification.md`](docs/rtl_verification.md).
 
-> ⚠️ **Scope note (2026-08).** Earlier versions of this README described a
+>  **Scope note (2026-08).** Earlier versions of this README described a
 > standalone banded-Smith-Waterman kernel targeting *Intel/Quartus*. That is
 > superseded: the target is **AWS F1 / Xilinx VU9P / Vivado**, and the project now
 > spans the full post-seeding pipeline (chaining, extension, merge-sort, mate rescue),
@@ -53,6 +53,9 @@ bit-exact to software:
   (`rtl/f1/cl_bsw_top.sv`) was built and verified to the same 13/13 golden, and the
   2.4 → 125 MHz timing campaign behind it still stands —
   [`docs/f1_build_runbook.md`](docs/f1_build_runbook.md).
+- ** Moved to F2** spent time converting the wrapper and other files to run on an F2 FPGA.
+- ** Final Status update:** Final files were never run on FPGA F2. So it is unsure if the 
+  whole build would run correctly without additional troubleshooting.
 
 ## Architecture (banded SW core)
 
