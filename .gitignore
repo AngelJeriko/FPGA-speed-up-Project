@@ -46,3 +46,57 @@ _remote_src/
 # Generated HLS simulation output
 **/csim/report/
 **/sim/report/verilog/
+
+# Vivado generated project directories
+*.cache/
+*.runs/
+*.gen/
+*.sim/
+*.hw/
+*.ip_user_files/
+
+# Vivado generated hardware artifacts
+*.dcp
+*.bit
+*.ltx
+*.xpr
+*.str
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.out
+
+# Python temporary files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Large sequencing datasets
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.cram
+*.sam
+
+# BWA-MEM2 generated indexes
+*.0123
+*.amb
+*.ann
+*.bwt.2bit.64
+*.pac
+
+# Local datasets and generated outputs
+/data/
+/datasets/
+/vectors/
+/build/
+/tmp/
+
+# AWS FPGA build artifacts
+*.tar
+*.tar.gz
+*.awsxclbin
